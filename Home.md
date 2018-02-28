@@ -1,11 +1,15 @@
+## Website
+
+Strapi website: https://strapi.io
+
 ## Blog posts
 
-Strapi blog: http://strapi.io/blog
+Strapi blog: https://strapi.io/blog
 
 ## Documentation
 
-Strapi documentation: http://strapi.io/documentation
+Strapi documentation: https://strapi.io/documentation
 
 ## Roadmap
 
-Strapi roadmap: https://github.com/wistityhq/strapi/wiki/Roadmap
+Strapi roadmap: https://github.com/strapi/strapi/blob/master/ROADMAP.md
