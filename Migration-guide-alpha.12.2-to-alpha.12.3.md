@@ -1,13 +1,13 @@
 **Here are the major changes:**
 
-- Framework test suite
-- Filters in the content manager plugin
-- One way relation in the content type builder
+- Framework tests suite
+- Filters in the Content Manager plugin
+- One way relation in the Content-Type Builder
 - GraphQL update: timestamp fields update and some bug fixes
-- Fix delete manyToMany relations with mongoose
+- Fix delete manyToMany relations with Mongoose
 
-**Usefull links:**
-- Change log: https://github.com/strapi/strapi/releases/tag/v3.0.0-alpha.12.3
+**Useful links:**
+- Changelog: https://github.com/strapi/strapi/releases/tag/v3.0.0-alpha.12.3
 - GitHub diff: https://github.com/strapi/strapi/compare/v3.0.0-alpha.12.2...v3.0.0-alpha.12.3
 
 <br>
@@ -28,7 +28,7 @@ When it's done, generate a new empty project `strapi new myNewProject` (don't pa
 
 Update the Strapi's dependencies version (move Strapi's dependencies to `3.0.0-alpha.12.3` version) of your project.
 
-Run `npm install strapi@3.0.0-alpha.12.3 --save` to update your strapi version and then run the same command for `strapi-mongoose` or `strapi-bookshelf` depending of the module you use in your application.
+Run `npm install strapi@3.0.0-alpha.12.3 --save` to update your strapi version and then run the same command for `strapi-mongoose` or `strapi-bookshelf` depending on the module you use in your application.
 
 <br>
 
@@ -36,17 +36,17 @@ Run `npm install strapi@3.0.0-alpha.12.3 --save` to update your strapi version a
 
 > If performed modifications in the Admin, you will have to manually migrate your changes.
 
-Delete your old admin folder and replace it by the new one.
+Delete your old admin folder and replace it with the new one.
 
 <br>
 
 ## Update the Plugins
 
-> If you did custom update on one of the plugin, you will have to manually migrate your update.
+> If you did a custom update on one of the plugin, you will have to manually migrate your update.
 
 Copy the fields and relations you had in your `/plugins/users-permissions/models/User.settings.json` file in the new one.
 
-Then, delete your old `plugins` folder and replace it by the new one.
+Then, delete your old `plugins` folder and replace it with the new one.
 
 <br>
 
