@@ -1,10 +1,10 @@
 **Here are the major changes:**
 
 - Framework test suite
-- Filters in content manager plugin
-- One way relation in content type builder
-- GraphQL update: timestamp fields update and some fixes
-- Fix delete relations manyToMany for mongoose
+- Filters in the content manager plugin
+- One way relation in the content type builder
+- GraphQL update: timestamp fields update and some bug fixes
+- Fix delete manyToMany relations with mongoose
 
 **Usefull links:**
 - Change log: https://github.com/strapi/strapi/releases/tag/v3.0.0-alpha.12.3
@@ -34,7 +34,7 @@ Run `npm install strapi@3.0.0-alpha.12.3 --save` to update your strapi version a
 
 ## Update the Admin
 
-> If you did custom update of the admin, you will have to manually migrate your update.
+> If performed modifications in the Admin, you will have to manually migrate your changes.
 
 Delete your old admin folder and replace it by the new one.
 
@@ -52,9 +52,9 @@ Then, delete your old `plugins` folder and replace it by the new one.
 
 ## ⚠️ Warning for SQL users
 
-Please check your `decimal` data type. If in the past you received `string` instead of `number` this issue has been fixed.
+Please check your `decimal` data type. If in the past you received `string` instead of `number` the issue has been fixed.
 
-It's the same for `boolean` type. If in the past you reveived `1` and `0` instead of `true` and `false`. We fixed it.
+Similarly for `boolean` type, if in the past you received `1` and `0` instead of `true` and `false`. We fixed it.
 
 <br>
 
