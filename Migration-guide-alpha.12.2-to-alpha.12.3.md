@@ -34,7 +34,7 @@ Run `npm install strapi@3.0.0-alpha.12.3 --save` to update your strapi version a
 
 ## Update the Admin
 
-> If performed modifications in the Admin, you will have to manually migrate your changes.
+> If you performed updates in the Admin, you will have to manually migrate your changes.
 
 Delete your old admin folder and replace it with the new one.
 
@@ -42,7 +42,7 @@ Delete your old admin folder and replace it with the new one.
 
 ## Update the Plugins
 
-> If you did a custom update on one of the plugin, you will have to manually migrate your update.
+> If you did a custom update on one of the plugins, you will have to manually migrate your update.
 
 Copy the fields and relations you had in your `/plugins/users-permissions/models/User.settings.json` file in the new one.
 
@@ -54,7 +54,7 @@ Then, delete your old `plugins` folder and replace it with the new one.
 
 Please check your `decimal` data type. If in the past you received `string` instead of `number` the issue has been fixed.
 
-Similarly for `boolean` type, if in the past you received `1` and `0` instead of `true` and `false`. We fixed it.
+Same thing for `boolean` type, if in the past you received `1` and `0` instead of `true` and `false`. We fixed it.
 
 <br>
 
