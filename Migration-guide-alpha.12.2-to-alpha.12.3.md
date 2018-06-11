@@ -64,5 +64,83 @@ GraphQL timestamp attribute change. If you are using `mongoose` nothing will cha
 
 If you are using `bookshelf` you will have to change `created_at` and `updated_at` by `createdAt` and `updatedAt`
 
+<br>
+
+## Add count route
+
+You need to add a new route in your API.
+
+Update the `./api/:name/config/route.json` file to add the new route. ⚠️ put it BEFORE the findOne route.
+
+```json
+{
+  "method": "GET",
+  "path": "/article/count",
+  "handler": "Article.count",
+  "config": {
+    "policies": []
+  }
+}
+```
+
+Then update your controller's file and add the count action.
+
+```js
+/**
+  * Count article records.
+  *
+  * @return {Number}
+  */
+
+count: async (ctx) => {
+  return strapi.services.article.count(ctx.query);
+}
+```
+
+For Mongo applications update the service of your API with the following code:
+
+```js
+/**
+  * Promise to count articles.
+  *
+  * @return {Promise}
+  */
+
+count: (params) => {
+  // Convert `params` object to filters compatible with Mongo.
+  const filters = strapi.utils.models.convertParams('article', params);
+
+  return Article
+    .count()
+    .where(filters.where);
+}
+```
+
+And for Postgres and MySQL applications with this one:
+
+```js
+/**
+  * Promise to count a/an article.
+  *
+  * @return {Promise}
+  */
+
+count: (params) => {
+  // Convert `params` object to filters compatible with Bookshelf.
+  const filters = strapi.utils.models.convertParams('article', params);
+
+  return Article.query(function(qb) {
+    _.forEach(filters.where, (where, key) => {
+      if (_.isArray(where.value)) {
+        for (const value in where.value) {
+          qb[value ? 'where' : 'orWhere'](key, where.symbol, where.value[value])
+        }
+      } else {
+        qb.where(key, where.symbol, where.value);
+      }
+    });
+  }).count();
+}
+```
 
 That's all, you have now upgraded to Strapi `alpha.12.3`.
