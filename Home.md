@@ -9,7 +9,7 @@ Strapi website: https://strapi.io
 
 ## Blog posts
 
-Strapi blog: https:blog.//strapi.io
+Strapi blog: https://blog.strapi.io
 
 ## Documentation
 
