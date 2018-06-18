@@ -9,3 +9,4 @@
 * [alpha.12.1 to alpha.12.2](migration-guide-alpha.12.1-to-alpha.12.2)
 * [alpha.12.2 to alpha.12.3](migration-guide-alpha.12.2-to-alpha.12.3)
 * [alpha.12.3 to alpha.12.4](migration-guide-alpha.12.3-to-alpha.12.4)
+* [alpha.12.4 to alpha.12.5](migration-guide-alpha.12.4-to-alpha.12.5)
