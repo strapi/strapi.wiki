@@ -11,3 +11,4 @@
 * [alpha.12.3 to alpha.12.4](migration-guide-alpha.12.3-to-alpha.12.4)
 * [alpha.12.4 to alpha.12.5](migration-guide-alpha.12.4-to-alpha.12.5)
 * [alpha.12.5 to alpha.12.6](migration-guide-alpha.12.5-to-alpha.12.6)
+* [alpha.12.6 to alpha.12.7](migration-guide-alpha.12.6-to-alpha.12.7)
