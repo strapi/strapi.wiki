@@ -52,6 +52,8 @@ Then, delete your old `plugins` folder and replace it with the new one.
 
 We update the name of the hook and the way we load them. `strapi-mongoose` is now `strapi-hook-mongoose`.
 As you can imagine, you also will have to update your hooks' dependencies in the `package.json` of your application.
+You also will have to update connectors of you database connections. Update in `./config/environments/**/database.json` file the `connector` key.
+
 
 <br>
 
