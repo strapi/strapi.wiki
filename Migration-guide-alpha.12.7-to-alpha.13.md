@@ -6,7 +6,7 @@
 
 **Useful links:**
 - Changelog: https://github.com/strapi/strapi/releases/tag/v3.0.0-alpha.13
-- GitHub diff: https://github.com/strapi/strapi/compare/v3.0.0-alpha.12.7...v3.0.0-alpha.13
+- GitHub diff: https://github.com/strapi/strapi/compare/v3.0.0-alpha.12.7...v3.0.0-alpha.13.0.1
 
 <br>
 
@@ -16,7 +16,7 @@
 
 ## Getting started
 
-Install Strapi `alpha.13` globally on your computer. To do so run `npm install strapi@3.0.0-alpha.13 -g`.
+Install Strapi `alpha.13` globally on your computer. To do so run `npm install strapi@3.0.0-alpha.13.0.1 -g`.
 
 When it's done, generate a new empty project `strapi new myNewProject` (don't pay attention to the database configuration).
 
@@ -24,9 +24,9 @@ When it's done, generate a new empty project `strapi new myNewProject` (don't pa
 
 ## Update node modules
 
-Update the Strapi's dependencies version (move Strapi's dependencies to `3.0.0-alpha.13` version) of your project.
+Update the Strapi's dependencies version (move Strapi's dependencies to `3.0.0-alpha.13.0.1` version) of your project.
 
-Run `npm install strapi@3.0.0-alpha.13 --save` to update your strapi version and then run the same command for `strapi-mongoose` or `strapi-bookshelf` depending on the module you use in your application.
+Run `npm install strapi@3.0.0-alpha.13.0.1 --save` to update your strapi version.
 
 <br>
 
@@ -50,11 +50,8 @@ Then, delete your old `plugins` folder and replace it with the new one.
 
 ## ⚠️ Update hook name
 
-We update the name of the hook and the way we load them. `strapi-mongoose` is now `strapi-hook-mongoose`.
+We update the name of the hook and the way we load them. `strapi-mongoose` is now `strapi-hook-mongoose`. This rename is needed for `strapi-bookshelf` and `strapi-knex`.
 As you can imagine, you also will have to update your hooks' dependencies in the `package.json` of your application.
 You also will have to update connectors of you database connections. Update in `./config/environments/**/database.json` file the `connector` key.
-
-
-<br>
 
 That's all, you have now upgraded to Strapi `alpha.13`.
