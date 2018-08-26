@@ -17,7 +17,7 @@
 
 ## Getting started
 
-Install Strapi `alpha.13.1` globally on your computer. To do so run `npm install strapi@3.0.0-alpha.14 -g`.
+Install Strapi `alpha.14` globally on your computer. To do so run `npm install strapi@3.0.0-alpha.14 -g`.
 
 When it's done, generate a new empty project `strapi new myNewProject` (don't pay attention to the database configuration).
 
@@ -61,4 +61,4 @@ Hope you will enjoy this new feature.
 
 <br>
 
-That's all, you have now upgraded to Strapi `alpha.13.1`.
+That's all, you have now upgraded to Strapi `alpha.14`.
