@@ -1,6 +1,6 @@
 **Here are the major changes:**
 
-- Generated API have pluralized routes 💥
+- Generated API routes are now pluralized 💥
 - Fix send email method
 
 
@@ -50,8 +50,8 @@ Then, delete your old `plugins` folder and replace it with the new one.
 
 ## ⚠️ Users API routes pluralized 💥
 
-Since we pluralized route ([issue](https://github.com/strapi/strapi/issues/504) - [pr](https://github.com/strapi/strapi/pull/1725)) the user API routes have been pluralized.
-If you call one of [these](https://github.com/strapi/strapi/pull/1725/files#diff-8836e4ea317896c004860b47776c800f) route, you will have to update it in your application.
+Since the routes are now pluralized ([issue](https://github.com/strapi/strapi/issues/504) - [pr](https://github.com/strapi/strapi/pull/1725)) you might need to update them in your client app.
+Routes list [here](https://github.com/strapi/strapi/pull/1725/files#diff-8836e4ea317896c004860b47776c800f)
 
 <br>
 
