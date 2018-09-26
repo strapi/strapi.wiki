@@ -48,7 +48,7 @@ Then, delete your old `plugins` folder and replace it with the new one.
 
 <br>
 
-## ⚠️ Users API route pluralized 💥
+## ⚠️ Users API routes pluralized 💥
 
 Since we pluralized route ([issue](https://github.com/strapi/strapi/issues/504) - [pr](https://github.com/strapi/strapi/pull/1725)) the user API routes have been pluralized.
 If you call one of [these](https://github.com/strapi/strapi/pull/1725/files#diff-8836e4ea317896c004860b47776c800f) route, you will have to update it in your application.
