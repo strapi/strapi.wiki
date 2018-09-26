@@ -16,7 +16,7 @@
 
 ## Getting started
 
-Install Strapi `alpha.14.1` globally on your computer. To do so run `npm install strapi@3.0.0-alpha.14.1 -g`.
+Install Strapi `alpha.14.1` globally on your computer. To do so run `npm install strapi@3.0.0-alpha.14.1.1 -g`.
 
 When it's done, generate a new empty project `strapi new myNewProject` (don't pay attention to the database configuration).
 
@@ -24,9 +24,9 @@ When it's done, generate a new empty project `strapi new myNewProject` (don't pa
 
 ## Update node modules
 
-Update the Strapi's dependencies version (move Strapi's dependencies to `3.0.0-alpha.14.1` version) of your project.
+Update the Strapi's dependencies version (move Strapi's dependencies to `3.0.0-alpha.14.1.1` version) of your project.
 
-Run `npm install strapi@3.0.0-alpha.14.1 --save` to update your strapi version.
+Run `npm install strapi@3.0.0-alpha.14.1.1 --save` to update your strapi version.
 
 <br>
 
@@ -48,4 +48,4 @@ Then, delete your old `plugins` folder and replace it with the new one.
 
 <br>
 
-That's all, you have now upgraded to Strapi `alpha.14.1`.
+That's all, you have now upgraded to Strapi `alpha.14.1.1`.
