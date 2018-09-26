@@ -16,3 +16,4 @@
 * [alpha.13 to alpha.13.1](migration-guide-alpha.13-to-alpha.13.1)
 * [alpha.13.1 to alpha.14](migration-guide-alpha.13.1-to-alpha.14)
 * [alpha.14 to alpha.14.1](migration-guide-alpha.14-to-alpha.14.1)
+* [alpha.14.1 to alpha.14.2](migration-guide-alpha.14.1-to-alpha.14.2)
