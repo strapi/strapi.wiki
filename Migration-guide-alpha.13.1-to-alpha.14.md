@@ -61,4 +61,8 @@ Hope you will enjoy this new feature.
 
 <br>
 
+## Heroku setups
+it's necessary to add `DATABASE_NAME` into your environment variable otherwise your app doesn't start.
+<br>
+
 That's all, you have now upgraded to Strapi `alpha.14`.
