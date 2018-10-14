@@ -51,7 +51,7 @@ Then, delete your old `plugins` folder and replace it with the new one.
 
 ## Reset your content manager settings
 
-We add a new section in the content manager configurations. You are now able to customize the inputs displayed in the contribution view.
+We added a new section in the content manager configurations. You are now able to customize the inputs displayed in the contribution view.
 
 The stored data format has been changed. That is why you **will have** to **delete** in the `core_store` collection/table the entry with the `key` `plugin_content-manager_schema`.
 
