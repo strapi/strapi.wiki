@@ -51,7 +51,7 @@ Then, delete your old `plugins` folder and replace it with the new one.
 
 ## Reset your content manager settings
 
-We add a new section in the content manager configurations. You are now able to customize the inputs displayed in the contribution view.
+We added a new section in the content manager configurations. You are now able to customize the inputs displayed in the contribution view.
 
 The stored data format has been changed. That is why you **will have** to **delete** in the `core_store` collection/table the entry with the `key` `plugin_content-manager_schema`.
 
@@ -59,6 +59,10 @@ Then take a ☕️ and take few minutes to reconfigure your stuffs.
 
 Hope you will enjoy this new feature.
 
+<br>
+
+## Heroku setups
+it's necessary to add `DATABASE_NAME` into your environment variable otherwise your app doesn't start.
 <br>
 
 That's all, you have now upgraded to Strapi `alpha.14`.
