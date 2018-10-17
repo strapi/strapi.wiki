@@ -21,3 +21,4 @@
 **Trouble shooting**
 
 * [Create files on Heroku](Create-files-on-Heroku)
+* [Deploy on Heroku](Deploy-on-Heroku)
