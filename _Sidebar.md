@@ -20,5 +20,6 @@
 
 **Trouble shooting**
 
+* [Switch from dev app to prod](Switch-from-dev-app-to-prod)
 * [Create files on Heroku](Create-files-on-Heroku)
 * [Deploy on Heroku](Deploy-on-Heroku)
