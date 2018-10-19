@@ -1,5 +1,4 @@
-[Website](https://strapi.io) | [Contributing guide](https://github.com/strapi/strapi/blob/master/CONTRIBUTING.md) | [Twitter](https://twitter.com/strapijs)
-
+[Website](https://strapi.io) | [Documentation](https://strapi.io/documentation) | [Contributing guide](https://github.com/strapi/strapi/blob/master/CONTRIBUTING.md)
 
 Copyright (c) 2015-2018 [Strapi Solution](https://strapi.io).
 
