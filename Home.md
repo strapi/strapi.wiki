@@ -50,6 +50,8 @@ Define the status:
 
 > ⚠️Only apply `priority` label if the issue is a `bug` type.
 
+--- 
+
 ## Website
 
 Strapi website: https://strapi.io
