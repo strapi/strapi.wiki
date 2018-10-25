@@ -17,6 +17,8 @@
 * [alpha.13.1 to alpha.14](migration-guide-alpha.13.1-to-alpha.14)
 * [alpha.14 to alpha.14.1](migration-guide-alpha.14-to-alpha.14.1)
 * [alpha.14.1 to alpha.14.2](migration-guide-alpha.14.1-to-alpha.14.2)
+* [alpha.14.2 to alpha.14.3](migration-guide-alpha.14.2-to-alpha.14.3)
+* [alpha.14.3 to alpha.14.4](migration-guide-alpha.14.3-to-alpha.14.4)
 
 **Trouble shooting**
 
