@@ -42,4 +42,26 @@ Then, delete your old `plugins` folder and replace it with the new one.
 
 <br>
 
+## Update Bookshelf services
+
+We update generated API with bookshelf.
+
+In `fetchAll` function replace `if (_.isArray(where.value)) {` with `if (_.isArray(where.value) && where.symbol !== 'IN') {`
+
+## Update Mongoose services
+
+We update generated API with mongoose.
+
+In `remove` function add the following condition:
+
+```js
+await Promise.all(
+  <%= globalID %>.associations.map(async association => {
+    if (!association.via || !data._id) {
+      return true;
+    }
+```
+
+<br>
+
 That's all, you have now upgraded to Strapi `alpha.14.4.0`.
