@@ -48,6 +48,8 @@ We update generated API with bookshelf.
 
 In `fetchAll` function replace `if (_.isArray(where.value)) {` with `if (_.isArray(where.value) && where.symbol !== 'IN') {`
 
+> From this change https://github.com/strapi/strapi/compare/v3.0.0-alpha.14.3...v3.0.0-alpha.14.4.0#diff-61ba361ed6161efcd5f4e583001cc9c9
+
 ## Update Mongoose services
 
 We update generated API with mongoose.
@@ -61,6 +63,8 @@ await Promise.all(
       return true;
     }
 ```
+
+> From this change https://github.com/strapi/strapi/compare/v3.0.0-alpha.14.3...v3.0.0-alpha.14.4.0#diff-c36b911d1bc2922e1d7cf93ae692e054
 
 <br>
 
