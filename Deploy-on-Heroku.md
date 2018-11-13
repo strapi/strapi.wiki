@@ -12,3 +12,6 @@ You have two choices:
 
 1. Remove environment values and set your database connection for your production environment.
 2. Add environment variables in your Heroku instance.
+
+⚠️`URI` is deprecated check this issue https://github.com/strapi/strapi/issues/2136
+Will be fixed soon as possible.
