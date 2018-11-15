@@ -10,6 +10,14 @@ Currently Windows has known issues, right now it is recommended that you either 
 
 Just like windows support, yarn is currently not supported. Support for yarn will come eventually but is not a priority.
 
+# Deployment Options
+
+Strapi as a headless CMS does not work well on cloud-services like heroku. You need a persistent filesystem for your media. Best is to get a virtual private server from Digitalocean or similar.
+
 # Best Practices
+
+## Front-end
+
+Strapi is consumer/front-end agnostic and thus provides no means of submitting a form directly via `application/x-www-form-urlencoded` or `multipart/form-data` (which is the content-type when submitting forms). You will need to send your requests via Ajax as `application/json`.
 
 **Work in Progress**
