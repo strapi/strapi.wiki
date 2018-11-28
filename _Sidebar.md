@@ -1,3 +1,16 @@
+**Strapi Docs**
+
+* [Code of Conduct](https://github.com/strapi/strapi/blob/master/CODE_OF_CONDUCT.md)
+* [Contrib Guide](https://github.com/strapi/strapi/blob/master/CONTRIBUTING.md)
+* [Github Issue Labels](https://github.com/strapi/strapi/wiki#issues-labels)
+* [Frequently Asked Questions](Frequently-Asked-Questions)
+
+**Troubleshooting**
+
+* [Switch from dev app to prod](Switch-from-dev-app-to-prod)
+* [Create files on Heroku](Create-files-on-Heroku)
+* [Deploy on Heroku](Deploy-on-Heroku)
+
 **Migration Guides**
 
 * [v1 to v3](migration-guide)
@@ -21,9 +34,3 @@
 * [alpha.14.3 to alpha.14.4](migration-guide-alpha.14.3-to-alpha.14.4)
 * [alpha.14.4 to alpha.14.5](migration-guide-alpha.14.4-to-alpha.14.5)
 * [alpha.14.5 to alpha.15](migration-guide-alpha.14.5-to-alpha.15)
-
-**Trouble shooting**
-
-* [Switch from dev app to prod](Switch-from-dev-app-to-prod)
-* [Create files on Heroku](Create-files-on-Heroku)
-* [Deploy on Heroku](Deploy-on-Heroku)
