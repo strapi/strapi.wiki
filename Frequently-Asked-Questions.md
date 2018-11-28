@@ -1,3 +1,5 @@
+**This FAQ is currently a work in progress, and is subject to change pretty often.**
+
 Below is a list of "common questions" asked in both Github issues or on the Strapi slack. Please note that this list may not be completely up to date.
 
 # Environment Support
@@ -20,4 +22,3 @@ Strapi as a headless CMS does not work well on cloud-services like heroku. You n
 
 Strapi is consumer/front-end agnostic and thus provides no means of submitting a form directly via `application/x-www-form-urlencoded` or `multipart/form-data` (which is the content-type when submitting forms). You will need to send your requests via Ajax as `application/json`.
 
-**Work in Progress**
