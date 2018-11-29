@@ -14,7 +14,14 @@ Just like windows support, yarn is currently not supported. Support for yarn wil
 
 # Deployment Options
 
-Strapi as a headless CMS does not work well on cloud-services like heroku. You need a persistent filesystem for your media. Best is to get a virtual private server from Digitalocean or similar.
+Strapi as a headless CMS does not work well on cloud-based "serverless" environments like heroku. 
+If you need a persistent file system for your media, it is best is to get a virtual private server from Digital Ocean, Vultr, or similar.
+
+## SSL Support
+
+Typically it is much easier when working with Nodejs projects to offload SSL and encryption to external services such as Nginx or Apache. Below is a basic guide on getting started with Nginx, Let's Encrypt, Vultr, and MySQL to get Strapi up and running in a production level environment:
+
+[DMehaffy's Guide to Strapi in Production](https://medium.com/@derrickmehaffy/using-strapi-in-production-with-https-717af82d1445)
 
 # Best Practices
 
