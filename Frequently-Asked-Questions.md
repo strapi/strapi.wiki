@@ -1,6 +1,17 @@
 **This FAQ is currently a work in progress, and is subject to change pretty often.**
 
 Below is a list of "common questions" asked in both Github issues or on the Strapi slack. Please note that this list may not be completely up to date.
+___
+
+**Table of Contents**
+- [Environment Support](#environment-support)
+  * [Windows](#windows)
+  * [Yarn](#yarn)
+- [Deployment Options](#deployment-options)
+  * [SSL Support](#ssl-support)
+- [Best Practices](#best-practices)
+  * [Front-end](#front-end)
+___
 
 # Environment Support
 
