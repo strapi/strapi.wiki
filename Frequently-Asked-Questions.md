@@ -11,6 +11,8 @@ ___
   * [SSL Support](#ssl-support)
 - [Best Practices](#best-practices)
   * [Front-end](#front-end)
+- [Common Error Messages](#common-error-messages)
+  * [URL not defined](#url-not-defined)
 ___
 
 # Environment Support
@@ -39,4 +41,10 @@ Typically it is much easier when working with Nodejs projects to offload SSL and
 ## Front-end
 
 Strapi is consumer/front-end agnostic and thus provides no means of submitting a form directly via `application/x-www-form-urlencoded` or `multipart/form-data` (which is the content-type when submitting forms). You will need to send your requests via Ajax as `application/json`.
+
+# Common Error Messages
+
+## URL not defined
+
+Upgrade to Node v10, version 8, 11 or anything above node 10 are not supported.
 
