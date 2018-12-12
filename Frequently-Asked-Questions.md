@@ -15,6 +15,7 @@ ___
   * [Upgrading between versions](#upgrading-between-versions)
 - [Common Error Messages](#common-error-messages)
   * [URL not defined](#url-not-defined)
+  * [Add user page is blank (when used behind a proxy)](#add-user-page-is-blank--when-used-behind-a-proxy-)
 ___
 
 # Environment Support
@@ -67,4 +68,15 @@ There are two ways to update from release to release, you can use the migration 
 ## URL not defined
 
 Upgrade to Node v10, version 8, 11 or anything above node 10 are not supported. [Related issue](https://github.com/strapi/strapi/issues/2428)
+
+## Add user page is blank (when used behind a proxy)
+
+If you are using Nginx to proxy your Strapi application with SSL you may hit an issue with the add user page showing a blank white screen, please see [this](https://github.com/strapi/strapi/issues/2424) issue for more information however you will need to modify your proxy block in your Nginx config to include the following:
+
+```
+location /content-manager {
+  proxy_set_header X-Forwarded-Host 'strapi';
+  proxy_pass http://localhost:1337;
+}
+```
 
