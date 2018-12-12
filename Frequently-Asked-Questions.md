@@ -42,9 +42,13 @@ Typically it is much easier when working with Nodejs projects to offload SSL and
 
 Strapi is consumer/front-end agnostic and thus provides no means of submitting a form directly via `application/x-www-form-urlencoded` or `multipart/form-data` (which is the content-type when submitting forms). You will need to send your requests via Ajax as `application/json`.
 
+## Upgrading between versions
+
+There are two ways to update from release to release, you can use the migration guides published here in the wiki to update from minor version to minor version, one by one. Or if you have not made any major changes to your models controllers and services, you can use the simple guide published by DMehaffy [here](https://github.com/strapi/strapi/issues/1880)
+
 # Common Error Messages
 
 ## URL not defined
 
-Upgrade to Node v10, version 8, 11 or anything above node 10 are not supported.
+Upgrade to Node v10, version 8, 11 or anything above node 10 are not supported. [Related issue](https://github.com/strapi/strapi/issues/2428)
 
