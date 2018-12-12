@@ -43,6 +43,20 @@ Typically it is much easier when working with Nodejs projects to offload SSL and
 
 Strapi is consumer/front-end agnostic and thus provides no means of submitting a form directly via `application/x-www-form-urlencoded` or `multipart/form-data` (which is the content-type when submitting forms). You will need to send your requests via Ajax as `application/json`.
 
+## Model & Field naming schemes
+
+Right now the Strapi backend does not handle different case options or symbols very well, this is being worked on however in the short term you will need to use all lowercase naming schemes. Many of us know this is ugly and makes the frontend look "incomplete" or "unprofessional", however until the backend support it, this is a requirement.
+
+The follow list has some examples of unsupported case styles (not limited to):
+
+* camelCase
+* PascalCase
+* snake_case
+* Sentence case
+* ect..ect
+
+Using an unsupported case style can cause problems with relations, breaking the GraphQL plugin, and many other unknown problems. As stated before in the future the Strapi team would like to add support for this but there is a lot of the internal API that needs to be rebuilt to split the backend schema from the frontend display names.
+
 ## Upgrading between versions
 
 There are two ways to update from release to release, you can use the migration guides published here in the wiki to update from minor version to minor version, one by one. Or if you have not made any major changes to your models controllers and services, you can use the simple guide published by DMehaffy [here](https://github.com/strapi/strapi/issues/1880).
