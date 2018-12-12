@@ -11,6 +11,7 @@ ___
   * [SSL Support](#ssl-support)
 - [Best Practices](#best-practices)
   * [Front-end](#front-end)
+  * [Upgrading between versions](#upgrading-between-versions)
 - [Common Error Messages](#common-error-messages)
   * [URL not defined](#url-not-defined)
 ___
@@ -44,7 +45,7 @@ Strapi is consumer/front-end agnostic and thus provides no means of submitting a
 
 ## Upgrading between versions
 
-There are two ways to update from release to release, you can use the migration guides published here in the wiki to update from minor version to minor version, one by one. Or if you have not made any major changes to your models controllers and services, you can use the simple guide published by DMehaffy [here](https://github.com/strapi/strapi/issues/1880)
+There are two ways to update from release to release, you can use the migration guides published here in the wiki to update from minor version to minor version, one by one. Or if you have not made any major changes to your models controllers and services, you can use the simple guide published by DMehaffy [here](https://github.com/strapi/strapi/issues/1880).
 
 # Common Error Messages
 
