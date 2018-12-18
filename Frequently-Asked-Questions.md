@@ -22,7 +22,7 @@ ___
 
 ## Windows
 
-Currently Windows has known issues, right now it is recommended that you either use WSL (Windows Subsystem Linux) or setup a Linux virtual machine. Better support will come eventually but right now it is not a priority for core Strapi development.
+Currently Windows has known issues, right now it is recommended that you either use WSL (Windows Subsystem Linux) or setup a Linux virtual machine. Better support will come eventually but right now it is not a priority for core Strapi development. [Related Issue](https://github.com/strapi/strapi/issues/1281)
 
 ## Yarn
 
