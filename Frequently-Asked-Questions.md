@@ -11,7 +11,7 @@ ___
   * [SSL Support](#ssl-support)
 - [Best Practices](#best-practices)
   * [Front-end](#front-end)
-  * [Model & Field naming schemes](#model---field-naming-schemes)
+  * [Model & Field naming schemes](#model--field-naming-schemes)
   * [Upgrading between versions](#upgrading-between-versions)
 - [Common Error Messages](#common-error-messages)
   * [URL not defined](#url-not-defined)
