@@ -1,8 +1,8 @@
-Maybe you tried to upload files or create new content type when your app is deployed on Heroku instance.
+Maybe you tried to upload files, create new content type, or are using SQLite when your app is deployed on Heroku instance.
 
 **But it's not possible!**
 
-As you maybe don't know, you can't create files on Heroku instances. Check the *[Ephemeral filesystem](https://devcenter.heroku.com/articles/dynos#ephemeral-filesystem)* of Heroku.
+As you maybe don't know, you can't create or update files on Heroku instances. Check the *[Ephemeral filesystem](https://devcenter.heroku.com/articles/dynos#ephemeral-filesystem)* of Heroku.
 
 ---
 
