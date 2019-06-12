@@ -6,16 +6,16 @@ ___
 **Table of Contents**
 - [Environment Support](#environment-support)
   * [Windows](#windows)
-  * [Yarn](#yarn)
 - [Deployment Options](#deployment-options)
   * [SSL Support](#ssl-support)
 - [Best Practices](#best-practices)
   * [Front-end](#front-end)
-  * [Model & Field naming schemes](#model--field-naming-schemes)
+  * [Model & Field naming schemes](#model---field-naming-schemes)
   * [Upgrading between versions](#upgrading-between-versions)
 - [Common Error Messages](#common-error-messages)
+  * [WARN EACCES or Error: EACCES: permission denied](#warn-eacces-or-error--eacces--permission-denied)
   * [URL not defined](#url-not-defined)
-  * [Add user page is blank (when used behind a proxy)](#add-user-page-is-blank)
+  * [Add user page is blank](#add-user-page-is-blank)
 ___
 
 # Environment Support
@@ -23,10 +23,6 @@ ___
 ## Windows
 
 Currently Windows has known issues, right now it is recommended that you either use WSL (Windows Subsystem Linux) or setup a Linux virtual machine. Better support will come eventually but right now it is not a priority for core Strapi development. [Related Issue](https://github.com/strapi/strapi/issues/1281)
-
-## Yarn
-
-Just like windows support, yarn is currently not supported. Support for yarn will come eventually but is not a priority.
 
 # Deployment Options
 
@@ -64,6 +60,12 @@ Using an unsupported case style can cause problems with relations, breaking the 
 There are two ways to update from release to release, you can use the migration guides published here in the wiki to update from minor version to minor version, one by one. Or if you have not made any major changes to your models controllers and services, you can use the simple guide published by DMehaffy [here](https://github.com/strapi/strapi/issues/1880).
 
 # Common Error Messages
+
+## WARN EACCES or Error: EACCES: permission denied
+
+This is due to a permissions problem with your global node directory please see the [following link](https://docs.npmjs.com/resolving-eacces-permissions-errors-when-installing-packages-globally) from NPM
+
+Or use something like NVM/NPX
 
 ## URL not defined
 
