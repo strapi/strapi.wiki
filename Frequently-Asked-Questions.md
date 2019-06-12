@@ -13,7 +13,7 @@ ___
   * [Model & Field naming schemes](#model---field-naming-schemes)
   * [Upgrading between versions](#upgrading-between-versions)
 - [Common Error Messages](#common-error-messages)
-  * [WARN EACCES or Error: EACCES: permission denied](#warn-eacces-or-error--eacces--permission-denied)
+  * [WARN EACCES or Error: EACCES: permission denied](#warn-eacces-or-error-eacces-permission-denied)
   * [URL not defined](#url-not-defined)
   * [Add user page is blank](#add-user-page-is-blank)
 ___
