@@ -69,7 +69,7 @@ Or use something like NVM/NPX
 
 ## URL not defined
 
-Upgrade to Node v10, version 8, 11 or anything above node 10 are not supported. [Related issue](https://github.com/strapi/strapi/issues/2428)
+Upgrade to Node v10 or Node v12, version 8, 11 are not supported. [Related issue](https://github.com/strapi/strapi/issues/2428)
 
 ## Add user page is blank
 
